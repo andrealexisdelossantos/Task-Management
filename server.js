@@ -34,14 +34,6 @@ const swaggerOptions = {
         description: 'Production Server (update after deployment)'
       }
     ],
-    components: {
-      securitySchemes: {
-        ApiKeyAuth: {
-          type: 'apiKey',
-          in: 'header',
-          name: 'x-api-key',
-          description: 'API Key for authentication'
-        }
       },
       schemas: {
         Task: {
@@ -76,8 +68,6 @@ const swaggerOptions = {
             message: { type: 'string' }
           }
         }
-      }
-    }
   },
   apis: ['./routes/*.js']
 };
